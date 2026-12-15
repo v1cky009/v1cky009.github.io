@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Contact · Vivekanand</title>
+  <meta name="description" content="Get in touch with Vivekanand.">
+  <meta property="og:title" content="Contact · Vivekanand">
+  <meta property="og:description" content="Get in touch with Vivekanand.">
+  <meta property="og:image" content="https://v1cky009.github.io/assets/img/headshot.jpg">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://v1cky009.github.io/contact.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script src="assets/js/main.js" defer></script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Vivekanand, home"><span class="brand-mark" aria-hidden="true">V</span><span class="brand-name">Vivekanand</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Menu</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog/">Blog</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme"><svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <header class="page-header">
+        <p class="kicker mono">Contact</p>
+        <h1>Let's talk</h1>
+        <p class="lede">Have a role, a project or a question in mind? Send me a message and I'll get back to you.</p>
+      </header>
+
+      <div class="contact-layout">
+        <form id="contact-form" class="form" novalidate data-user="vivekroopani" data-domain="gmail.com">
+          <div class="form-row">
+            <div class="field">
+              <label for="cf-name">Your name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required aria-describedby="cf-name-error">
+              <p class="field-error" id="cf-name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="cf-email">Your email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-error">
+              <p class="field-error" id="cf-email-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-subject">Subject <span class="post-meta">(optional)</span></label>
+            <input id="cf-subject" name="subject" type="text">
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" required aria-describedby="cf-message-error"></textarea>
+            <p class="field-error" id="cf-message-error" aria-live="polite"></p>
+          </div>
+          <div>
+            <button class="btn btn-primary" type="submit">Open in my email app →</button>
+          </div>
+          <p class="form-note">This form doesn't send anything by itself. It opens your own email app with the message already written, and you press send. Nothing is stored on this site.</p>
+          <p id="form-status" class="form-status" role="status" hidden></p>
+        </form>
+
+        <aside class="aside-card" aria-labelledby="elsewhere-heading">
+          <h2 id="elsewhere-heading">Elsewhere</h2>
+          <ul>
+            <li>
+              <span class="label mono">Email</span>
+              <span class="email-line">
+                <a data-email data-user="vivekroopani" data-domain="gmail.com" href="#">vivekroopani [at] gmail.com</a>
+                <button class="copy-btn" type="button" hidden>Copy</button>
+              </span>
+            </li>
+            <li><span class="label mono">LinkedIn</span><a href="https://www.linkedin.com/in/vivekanand7" rel="me noopener">linkedin.com/in/vivekanand7</a></li>
+            <li><span class="label mono">GitHub</span><a href="https://github.com/v1cky009" rel="me noopener">github.com/v1cky009</a></li>
+            <li><span class="label mono">Based in</span><span>Karachi, Pakistan (PKT, UTC+5)</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Vivekanand · Built with care in Karachi.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/v1cky009" rel="me noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vivekanand7" rel="me noopener">LinkedIn</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
